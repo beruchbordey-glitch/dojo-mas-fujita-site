@@ -43,8 +43,8 @@
       <div class="hours">
         <div><b>Mardi</b><span>18h45 – 20h30</span></div>
         <div><b>Jeudi</b><span>18h45 – 20h30</span></div>
-        <div><b>Aïkikaï</b><span>Hombu Dojo · Tokyo</span></div>
-      </div>
+        <div><b>Samedi</b><span>Horaire : nous contacter</span></div>
+              </div>
     </div>
     <div class="hero-logo"><img src="img/logo.jpg" alt="Emblème du Dojo Mas Fujita"></div>
   </div>
@@ -202,7 +202,7 @@
         <ul>
           <li>Être sûr d’avoir le nombre requis de jours de pratique avant de se présenter à un examen.</li>
           <li>Le bulletin d’application et les frais d’examen doivent être remis 3 jours avant l’examen.</li>
-          <li>Le mémoire ou l’essai doit être rendu au sensei 3 jours avant l’examen.</li>
+          <li>Le mémoire ou l’essai doit être rendu au sensei 10 à 8 jours avant l’examen.</li>
           <li>La participation aux stages nationaux organisés par la fédération est prise en compte.</li>
           <li>Âge minimum : 15 ans pour le 1<sup>er</sup> Dan, 22 ans pour le Yondan.</li>
           <li>Les examens se font au dojo où vous pratiquez normalement, ou pendant les stages nationaux.</li>
@@ -242,15 +242,16 @@
     </div>
     <div class="prices">
       <div class="price reveal">
-        <h3>Inscription</h3>
-        <div class="amt">5 000 <small>FCFA</small></div>
-        <p style="color:var(--mute);font-size:.92rem">Frais d’adhésion au dojo, une seule fois.</p>
+        <h3>Inscription annuelle</h3>
+        <div class="amt">5 000 <small>FCFA / an</small></div>
+        <p style="color:var(--mute);font-size:.92rem">Frais d’adhésion au dojo pour l’année.</p>
+        <p class="note">Réinscription : 5 000 FCFA à payer à la fin de chaque année pour la nouvelle saison.</p>
       </div>
       <div class="price feat reveal">
         <h3>Pack de départ</h3>
         <div class="amt">35 000 <small>FCFA</small></div>
         <ul>
-          <li><span>Inscription</span><span>5 000</span></li>
+          <li><span>Inscription annuelle</span><span>5 000</span></li>
           <li><span>Caution 2 mois (2 × 15 000)</span><span>30 000</span></li>
         </ul>
         <p class="note">Pour commencer à pratiquer dès le premier cours.</p>
@@ -258,7 +259,7 @@
       <div class="price reveal">
         <h3>Mensualité</h3>
         <div class="amt">15 000 <small>FCFA / mois</small></div>
-        <p style="color:var(--mute);font-size:.92rem">Deux cours par semaine : mardi et jeudi, 18h45 – 20h30.</p>
+        <p style="color:var(--mute);font-size:.92rem">Cours le mardi et le jeudi de 18h45 à 20h30, et le samedi.</p>
         <p class="note">À régler avant le 5 du mois.</p>
       </div>
     </div>
@@ -310,9 +311,10 @@
     <div class="form-wrap">
       <div class="reveal">
         <ol class="steps">
-          <li><b>Venir au dojo</b><p>Mardi ou jeudi, à 18h45. Observez un cours et présentez-vous à l’enseignant.</p></li>
+          <li><b>Venir au dojo</b><p>Mardi, jeudi (18h45) ou samedi. Observez un cours et présentez-vous à l’enseignant.</p></li>
           <li><b>Remplir la fiche</b><p>Complétez le formulaire : il s’envoie directement au dojo par WhatsApp. Vous pouvez aussi remplir la fiche papier au dojo.</p></li>
-          <li><b>Régler l’inscription</b><p>35 000 FCFA (inscription + caution de 2 mois), puis 15 000 FCFA par mois avant le 5.</p></li>
+          <li><b>Régler l’inscription</b><p>35 000 FCFA (inscription annuelle + caution de 2 mois), puis 15 000 FCFA par mois avant le 5. Réinscription : 5 000 FCFA chaque nouvelle année.</p></li>
+          <li><b>Une question ?</b><p>WhatsApp : <a href="https://wa.me/242064994750" target="_blank" rel="noopener"><strong>06 499 47 50</strong></a><br>Appels : <a href="tel:+242053326594"><strong>05 332 65 94</strong></a></p></li>
           <li><b>Monter sur le tatami</b><p>Onegai shimasu ! Votre parcours commence au 6<sup>e</sup> ou 5<sup>e</sup> Kyu.</p></li>
         </ol>
       </div>
@@ -326,7 +328,18 @@
           <select name="Grade"><option>Débutant</option><option>6e Kyu</option><option>5e Kyu</option><option>4e Kyu</option><option>3e Kyu</option><option>2e Kyu</option><option>1er Kyu</option><option>1er Dan ou plus</option></select></div>
         <div><label>Personne à prévenir</label><input name="Personne à prévenir"></div>
         <div><label>Son téléphone</label><input name="Téléphone d’urgence" type="tel"></div>
+        <div class="full"><label>Fonction / profession <em class="opt">facultatif</em></label><input name="Fonction" placeholder="Ex. : militaire, avocat, étudiant, enseignant…"></div>
         <div class="full"><label>Responsable légal (si mineur)</label><input name="Responsable légal"></div>
+        <div class="full"><label>Avez-vous déjà pratiqué l’aïkido ailleurs ?</label>
+          <div class="yn"><label><input type="radio" name="Déjà pratiqué" value="Non" checked> Non</label><label><input type="radio" name="Déjà pratiqué" value="Oui"> Oui</label></div></div>
+        <fieldset class="full prev" id="prev" disabled>
+          <legend>Votre parcours précédent</legend>
+          <div><label>Lieu (dojo, ville, pays)</label><input name="Lieu de pratique"></div>
+          <div><label>Grade obtenu</label><input name="Grade obtenu" placeholder="Ex. : 3e Kyu"></div>
+          <div><label>Nom du maître / enseignant</label><input name="Nom du maître"></div>
+          <div><label>Durée de pratique</label><input name="Durée de pratique" placeholder="Ex. : 2 ans"></div>
+          <div class="full"><label>Autres informations</label><textarea name="Autres informations" rows="3" placeholder="Fédération, stages suivis, passeport Yudansha…"></textarea></div>
+        </fieldset>
         <label class="chk full"><input type="checkbox" required> Je reconnais avoir pris connaissance des tarifs et de l’échéance du 5 de chaque mois.</label>
         <div class="full"><button class="btn btn-wa" type="submit">Envoyer ma fiche sur WhatsApp</button></div>
         <div class="result" id="res">
@@ -357,8 +370,10 @@
         <h4>Horaires</h4>
         <p>Mardi · 18h45 – 20h30</p>
         <p>Jeudi · 18h45 – 20h30</p>
+        <p>Samedi · nous contacter</p>
         <h4 style="margin-top:24px">Contact</h4>
-        <p><a href="https://wa.me/242066671878" target="_blank" rel="noopener">WhatsApp : +242 06 667 18 78</a></p>
+        <p><a href="https://wa.me/242064994750" target="_blank" rel="noopener">WhatsApp : 06 499 47 50</a></p>
+        <p><a href="tel:+242053326594">Appels : 05 332 65 94</a></p>
       </div>
       <div>
         <h4>Navigation</h4>
@@ -374,7 +389,7 @@
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/242066671878?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20Dojo%20Mas%20Fujita." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<a class="wa-float" href="https://wa.me/242064994750?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20Dojo%20Mas%20Fujita." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <div class="lb" id="lb"><img alt=""></div>
 
 <script>
@@ -436,13 +451,15 @@ lb.onclick=()=>lb.classList.remove('on');
 
 // Formulaire
 const f=document.getElementById('f');
+const prev=document.getElementById('prev');
+f.querySelectorAll('input[name="Déjà pratiqué"]').forEach(r=>r.onchange=()=>{prev.disabled=f.querySelector('input[name="Déjà pratiqué"]:checked').value!=='Oui'});
 f.onsubmit=ev=>{ev.preventDefault();
-  const lines=['FICHE D’INSCRIPTION — DOJO MAS FUJITA (C3A)','Mardi et jeudi • 18h45 à 20h30',''];
+  const lines=['FICHE D’INSCRIPTION — DOJO MAS FUJITA (C3A)','Mardi et jeudi 18h45 – 20h30 • Samedi',''];
   new FormData(f).forEach((v,k)=>{if(v)lines.push(k+' : '+v)});
-  lines.push('','Inscription + caution (2 mois) : 35 000 FCFA','Mensualité : 15 000 FCFA, avant le 5 de chaque mois','Date : '+new Date().toLocaleDateString('fr-FR'));
+  lines.push('','Inscription annuelle + caution (2 mois) : 35 000 FCFA','Mensualité : 15 000 FCFA, avant le 5 de chaque mois','Date : '+new Date().toLocaleDateString('fr-FR'));
   const txt=lines.join('\n');
   document.getElementById('out').textContent=txt;
-  const url='https://wa.me/242066671878?text='+encodeURIComponent(txt);
+  const url='https://wa.me/242064994750?text='+encodeURIComponent(txt);
   document.getElementById('wa').href=url;
   document.getElementById('res').classList.add('on');
   try{const w=window.open(url,'_blank');if(!w)throw 0}catch(_){}
