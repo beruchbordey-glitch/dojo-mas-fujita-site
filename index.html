@@ -459,7 +459,7 @@ f.onsubmit=ev=>{ev.preventDefault();
   lines.push('','Inscription annuelle + caution (2 mois) : 35 000 FCFA','Mensualité : 15 000 FCFA, avant le 5 de chaque mois','Date : '+new Date().toLocaleDateString('fr-FR'));
   const txt=lines.join('\n');
   document.getElementById('out').textContent=txt;
-  const url='https://wa.me/242064994750?text='+encodeURIComponent(txt);
+  const url='https://wa.me/242053326594?text='+encodeURIComponent(txt);
   document.getElementById('wa').href=url;
   document.getElementById('res').classList.add('on');
   try{const w=window.open(url,'_blank');if(!w)throw 0}catch(_){}
